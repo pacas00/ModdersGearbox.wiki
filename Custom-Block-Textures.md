@@ -21,7 +21,9 @@ Textures without any suffix will be applied to all sides, while specific suffixe
 If you don't supply a normal map, the default will be used. Take note of this when replacing existing blocks.
 
 
-Texture sizes
+<br/>
+
+# Texture sizes
 
 All block textures are 146 x 146. They have a 8px border, a 1px blur/bleed/blend/OrSomething and then the inner 128px is the block texture.
 
