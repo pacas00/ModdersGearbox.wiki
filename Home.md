@@ -1,5 +1,7 @@
 Welcome to the ModdersGearbox wiki!
 
-This is a work in progress.
+Modders - Use these documentation pages to your modding advantage!
+Users - If a mod needs this, it's because it lets them use the following features to make your game better!
 
-A proper page will be here soon!
+Features:
+[Custom Block Textures](https://github.com/pacas00/ModdersGearbox/wiki/Custom-Block-Textures)
