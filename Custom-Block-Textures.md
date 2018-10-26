@@ -19,3 +19,14 @@ Each texture also can optionally have any of the following suffixes: _top, _side
 Textures without any suffix will be applied to all sides, while specific suffixes will be applied to that side.
 
 If you don't supply a normal map, the default will be used. Take note of this when replacing existing blocks.
+
+
+Texture sizes
+
+All block textures are 146 x 146. They have a 8px border, a 1px blur/bleed/blend/OrSomething and then the inner 128px is the block texture.
+
+Template Here.
+
+Generally, duplicating the outer edge of the 128px texture out into the 1px something works. It's up to you if you want to draw the texture to fill the whole 146px.
+
+Example Here.
