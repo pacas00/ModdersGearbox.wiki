@@ -7,11 +7,11 @@ Inside your mod folder, use the following stucture
 * * Diffuse\
 * * * yourauthorname.myawesomeblockkey.png
 * * * yourauthorname.myawesomeblockkey_side.png
-* * * SomeExistingBlockYourReplacing.png
+* * * SomeExistingBlockTextureYourReplacing.png
 * * Normal\
 * * * yourauthorname.myawesomeblockkey.png
 * * * yourauthorname.myawesomeblockkey_side.png
-* * * SomeExistingBlockYourReplacing.png
+* * * SomeExistingBlockTextureYourReplacing.png
 
 The Diffuse folder houses the coloured textures for the terrain, while the optional Normal folder houses the bump map textures.
 
@@ -20,6 +20,7 @@ Textures without any suffix will be applied to all sides, while specific suffixe
 
 If you don't supply a normal map, the default will be used. Take note of this when replacing existing blocks.
 
+You can also replace vanilla block textures, 'SomeExistingBlockTextureYourReplacing.png' in the above case can refer to any base game block like 'Rock', 'Sand' or 'HardenedResin'
 
 <br/>
 
