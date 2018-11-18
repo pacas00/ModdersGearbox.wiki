@@ -1,6 +1,6 @@
 The Custom Block Textures feature allow you to add and replace terrain textures in a code-free way.
 
-Inside your mod folder, use the following stucture
+Inside your mod folder, use the following stucture;  (Testing, testing, 1,2,3?)
                
 * Mod.Config
 * BlockTextures\
