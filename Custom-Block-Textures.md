@@ -34,7 +34,7 @@ Generally, duplicating the outer edge of the 128px texture out into the 1px some
 
 ![Example](https://i.imgur.com/Fv8bmPG.png)
 
-Starting with Modder's Gearbox v1.1, we support HD textures and resizing. See [HD Support and The Resizer](https://github.com/pacas00/ModdersGearbox/wiki/HD-Texture-Support-and-the-built-in-Texture-Resizer) for details
+Starting with Modder's Gearbox v1.1, we support HD textures and resizing. See [HD Support and The Resizer](https://github.com/pacas00/ModdersGearbox/wiki/HD-Support-and-The-Resizer) for details
 
 # Ore Texture Stages
 
