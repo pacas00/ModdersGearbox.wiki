@@ -26,13 +26,15 @@ You can also replace vanilla block textures, 'SomeExistingBlockTextureYourReplac
 
 # Texture sizes
 
-All block textures are 146 x 146. They have a 8px border, a 1px blur/bleed/blend/OrSomething and then the inner 128px is the block texture.
+All vanilla block textures are 146 x 146. They have a 8px border, a 1px blur/bleed/blend/OrSomething and then the inner 128px is the block texture.
 
 ![Template](https://i.imgur.com/TBcrtBI.png)
 
 Generally, duplicating the outer edge of the 128px texture out into the 1px something works. It's up to you if you want to draw the texture to fill the whole 146px.
 
 ![Example](https://i.imgur.com/Fv8bmPG.png)
+
+Starting with Modder's Gearbox v1.1, we support HD textures and resizing. See [HD Support and The Resizer](https://github.com/pacas00/ModdersGearbox/wiki/HD-Texture-Support-and-the-built-in-Texture-Resizer) for details
 
 # Ore Texture Stages
 
